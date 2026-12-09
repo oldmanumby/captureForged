@@ -1,0 +1,15 @@
+# Local files
+# **/.*
+# **/_*
+# **/_assets
+*.code-workspace
+.DS_Store
+.cache
+.env
+captureForged.conf
+.captureForged-state.json
+.audio/
+# Python venv
+.venv/
+__pycache__/
+transcripts/

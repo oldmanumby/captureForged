@@ -1,0 +1,14 @@
+{
+    "webshare_username": "",
+    "webshare_password": "",
+    "use_proxy_for_batch": true,
+    "delay_seconds": 30,
+    "default_model": "openai/whisper-large-v3-turbo",
+    "language": "",
+    "keep_audio": false,
+    "audio_format": "m4a",
+    "max_retries": 2,
+    "skip_silence": true,
+    "silence_noise_db": -45,
+    "silence_min_seconds": 2.0
+}
